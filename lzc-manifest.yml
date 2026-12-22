@@ -74,8 +74,8 @@ application:
 services:
   zerobyte:
     # ghcr.io/nicotsx/zerobyte:v0.12.0
-    # upstream: ghcr.io/nicotsx/zerobyte:v0.47.0
-    image: registry.lazycat.cloud/czyt/nicotsx/zerobyte:507d94390f17577a
+    # upstream: ghcr.io/nicotsx/zerobyte:v0.47.1
+    image: registry.lazycat.cloud/czyt/nicotsx/zerobyte:8c01bcfab8a5de88
     environment:
       - APP_SECRET={{ stable_secret "zerobyte_app_secret" }}
       - BASE_URL=https://{{ .S.AppDomain }}
